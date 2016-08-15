@@ -6,5 +6,6 @@ Conskit (Construction Kit) is a toolkit for building Clojure web applications in
   - [Why TrapperKeeper?](https://github.com/conskit/conskit/wiki/Overview#why-trapperkeeper)
 - [Core Concepts](https://github.com/conskit/conskit/wiki/Core-Concepts)
 - [Modules](https://github.com/conskit/conskit/wiki/Modules)
+  - [Building your own Module](https://github.com/conskit/conskit/wiki/Modules#building-your-own-module)
 - [Tutorials]()
   -  [Lets Build a Book Database](https://github.com/conskit/conskit/wiki/Let's-Build-a-Book-Database-(CRUD))
