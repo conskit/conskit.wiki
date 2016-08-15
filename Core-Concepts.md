@@ -49,7 +49,7 @@ How do you add more metadata?
                        :f (fn [req] "gogogogo")}}
 ```
 
-You guessed it! the macro leverages the syntax for clojure's default metadata. In Conskit terminology however these are called **annotations**. We will see why these **annotations** are useful when looking at [Interceptors]() and [The Action Registry]() later.
+You guessed it! the macro leverages the syntax for clojure's default metadata. In Conskit terminology however, these are called **annotations**. We will see why these **annotations** are useful when looking at [Interceptors]() and [The Action Registry]() later.
 
 Lastly, note that the `:id` for the action is a namespaced keyword that is created using the namespace it was defined in (`foo`) and the specified name of the action (`my-first-action`). If you don't want this default behaviour then you can always specify your own namespace on the action name:
 
@@ -128,10 +128,10 @@ A couple of things to notice here:
  :fn (fn [{:keys []}]} (merge ...))}
 ```
 We will see later how this provides some guarantees around the availability of bindings at startup time
- - Finally, notice that there is no `:actions`. This is because the actions are a part of the function (`:fn`) body and are not realized/produced until the function is called which we will see later when discussing the Action Registry
+ - Finally, notice that there is no `:actions` key. This is because the actions are a part of the function (`:fn`) body and are not realized/produced until the function is called which we will see later when discussing the Action Registry
  
 ## Interceptors
- Interceptors, as their name might suggest, act as entry and exit gatekeepers for for actions. The behave similar in nature to ring's [middleware](https://github.com/ring-clojure/ring/wiki/Concepts#middleware) or pedestal's own [intercepters](https://github.com/pedestal/pedestal/blob/master/guides/documentation/service-interceptors.md) if you're familiar. An Interceptor like its cousins Action and Controller is also a map concealed by a macro `definterceptor`:
+ Interceptors, as their name might suggest, act as entry and exit gatekeepers for actions. They behave similar in nature to ring's [middleware](https://github.com/ring-clojure/ring/wiki/Concepts#middleware) or pedestal's own [intercepters](https://github.com/pedestal/pedestal/blob/master/guides/documentation/service-interceptors.md) if you're familiar. An Interceptor like its cousins Action and Controller is also a map concealed by a macro `definterceptor`:
  
 ```clojure
 (ns baz
