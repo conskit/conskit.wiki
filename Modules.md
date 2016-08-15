@@ -1,6 +1,6 @@
 | Module   | Service key |      Description | Depends On
 |----------|------|-------|-------------|
-| [ck.routing](https://github.com/conskit/ck.routing) |`:CKRouter`|A generic routing module that creates a ring handler | `:Action-Registry`
+| [ck.routing](https://github.com/conskit/ck.routing) |`:CKRouter`|A generic routing module that creates a ring handler | `:ActionRegistry`
 | [ck.server](https://github.com/conskit/ck.server) |`:CKServer` |A generic web server module that can run servers using a ring handler|`:CKRouter`|
 |[ck.migrations](https://github.com/conskit/ck.migrations)| `:CKMigration` | A database migrations module | None |
 |[ck.mailer](https://github.com/conskit/ck.mailer)| `:CKMailer` | A email module built with [clojurewerkz/mailer](https://github.com/clojurewerkz/mailer)| None |
