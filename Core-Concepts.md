@@ -190,9 +190,6 @@ Interceptors can also be declared to accept one additional parameter. You may ha
 ```
 Note the use of a set (`#{}`) to specify the bindings.
 
-### Precedence/Priority
-ddd
-
 ## The Action Registry
 
 The final piece to our big puzzle is the piece that ties everything together: **The Action Registry**.
@@ -258,7 +255,22 @@ These components are stored in a temporary container and once the `ActionRegistr
 6. The map of intercepted/wrapped actions for each controller is then registered one by one while checking for duplicates which can be either overriden by whichever action is registered last or an error can be thrown that aborts the build process. This is predicated on the value of `allow-overides` in the registry settings/config
 7. The final map of actions is store within the `ActionRegistry` service context.
 
-That's it! At this point the actions are now all registered and can be retrieved using our `get-action` service method and invoked using `conskit.protocols/invoke` or should you just need access to the metadata `select-meta-keys` is also at your disposal. 
+That's it! At this point the actions are now all registered and can be retrieved using our `get-action` service method and invoked using `conskit.protocols/invoke` or should you just need access to the metadata `select-meta-keys` is also at your disposal.
+
+### Interceptor Precedence/Priority
+
+Annotations can typically be declared in any order on an action. To handle cases where certain interceptors should wrap actions in a particular order, a priority mapping can be specified in the registry settings using the fully qualified annotation name (where the higher the number, the closer it is to the action):
+
+```
+registry: {
+  interceptors: {
+    priorities: {
+      "ck.react-server/react-server-page": 1
+      "myapp.services.socket/anti-forgery": 0
+    }
+  }
+}
+```
 
 ## Conclusion
 So as you can see, the proof is in the pudding. Conskit only provides 1 service with 5 methods to create and manage a map of actions which is not super impressive in and of it self but becomes a very poweful way to integrate the components of your application. What's probably more impressive is that there is no obligation to the default implementation of the `ActionRegistry` protocol provided by Conskit. In fact the beauty of TrapperKeeper and in turn this toolkit is that nothing is set in stone, everything can be replaced whether your project is still in development or has been in production for a year or two.
