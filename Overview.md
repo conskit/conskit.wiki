@@ -1,0 +1,9 @@
+## Why?
+Too many frameworks offer monolithic strutures that provide APIs to different functionality. What if I want to change the routing or email functionality your framework? I can't as routing is tied to some other framework feature. What if your database abstraction library doesn't behave as expected? Questions like these often come up at a point in the project when time and effort has already been expended/investing in the tool of choice. You suddenly find yourself deciding if it would be easier to start over with something new or hack around your issue somehow. 
+
+The Clojure community discourages these types of frameworks and instead advocates for the use of a collection of libraries to achieve your goal. However, there seems to be a difference in opinion in how these libaries should be "glued" together. The most popular solution seems to be providing a Leningen template with a set of tools pre-"glued" with boilerplate code. Once your project has matured somewhat, if you should need to "unglue" a particular component and you didn't take care to make your application modular (as most beginners will do), you find that while it is possible, it becomes a tedious excercise.
+
+Conskit provides a somewhat unique perspective on the "glue" by leveraging microservices through trapperkeeper
+
+## Why TrapperKeeper?
+[TrapperKeeper](), made by puppetlabs, provides a very nice mashup of two architectural paradigms that the clojure community has welcomed and endorsed: [Component/System]() and [Graph]() by the Prismatic guys. It uses Component to manage services and their lifecylces then Graph is used to manage the dependence between the services themselves. I chose TrapperKeeper for this reason, as service contracts can be declared and their implementations can be easily substituted including what constitutes the core of Conskit which is a service itself.
