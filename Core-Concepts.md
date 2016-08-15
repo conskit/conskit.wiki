@@ -49,7 +49,7 @@ How do you add more metadata?
                        :f (fn [req] "gogogogo")}}
 ```
 
-You guessed it! the macro leverages the syntax for clojure's default metadata. In Conskit terminology however, these are called **annotations**. We will see why these **annotations** are useful when looking at [Interceptors]() and [The Action Registry]() later.
+You guessed it! the macro leverages the syntax for clojure's default metadata. In Conskit terminology however, these are called **annotations**. We will see why these **annotations** are useful when looking at [Interceptors](https://github.com/conskit/conskit/wiki/Core-Concepts#interceptors) and [The Action Registry](https://github.com/conskit/conskit/wiki/Core-Concepts#the-action-registry) later.
 
 Lastly, note that the `:id` for the action is a namespaced keyword that is created using the namespace it was defined in (`foo`) and the specified name of the action (`my-first-action`). If you don't want this default behaviour then you can always specify your own namespace on the action name:
 
@@ -195,7 +195,7 @@ Note the use of a set (`#{}`) to specify the bindings.
 The final piece to our big puzzle is the piece that ties everything together: **The Action Registry**.
 
 ### Services
-Before we dive into what the Action Registry does outside of what it's name suggests. We need to have an understanding of what a typical TrapperKeeper project entails. Without going into too much detail (Trapperkeeper's [documentation]() is already comprehensive), TrapperKeeper provides a macro named [`defservice`]() that defines a var with a new service with init, start and stop methods to control its lifecycle and it is referenced from a configuration file (bootstrap.cfg typically). 
+Before we dive into what the Action Registry does outside of what it's name suggests. We need to have an understanding of what a typical TrapperKeeper project entails. Without going into too much detail (Trapperkeeper's [documentation](https://github.com/puppetlabs/trapperkeeper/blob/master/documentation/Index.md) is already comprehensive), TrapperKeeper provides a macro named [`defservice`](https://github.com/puppetlabs/trapperkeeper/blob/master/documentation/Defining-Services.md#defining-services) that defines a var with a new service with init, start and stop methods to control its lifecycle and it is referenced from a configuration file (bootstrap.cfg typically). 
 ```
 conskit.core/registry
 org.bar/another-service
@@ -275,6 +275,6 @@ registry: {
 ## Conclusion
 So as you can see, the proof is in the pudding. Conskit only provides 1 service with 5 methods to create and manage a map of actions which is not super impressive in and of it self but becomes a very poweful way to integrate the components of your application. What's probably more impressive is that there is no obligation to the default implementation of the `ActionRegistry` protocol provided by Conskit. In fact the beauty of TrapperKeeper and in turn this toolkit is that nothing is set in stone, everything can be replaced whether your project is still in development or has been in production for a year or two.
 
-Go check out some of the [modules]() available to see how conskit is used. Also, check out the official [lein template]() and start building something today without any worries about the coupling of your components.
+Go check out some of the [modules](https://github.com/conskit/conskit/wiki/Modules) available to see how conskit is used. Also, check out the official [lein template](https://github.com/conskit/ck_app) and start building something today without any worries about the coupling of your components.
 
 Where Next? Take a look at some [Guidelines/Conventions]() that should make it easier to integrate your components and grow your application if you stick with them. 
