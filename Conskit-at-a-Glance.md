@@ -173,7 +173,7 @@ But! Of course it would be nice to have some reasonable defaults for these and o
 - [ck.server](https://github.com/conskit/ck.server)
 - [ck.migrations](https://github.com/conskit/ck.migrations)
 - [ck.mailer](https://github.com/conskit/ck.mailer)
-- [*Plus more...*](https://github.com/conskit)
+- [*Plus more...*](https://github.com/conskit/conskit/wiki/Modules)
 
 
 ### What about the actions?
