@@ -30,7 +30,7 @@ Actions can be created using the `action` macro:
   [req]
   "gogogogo")
 ```
-This is simply expandes to:
+This is simply expands to:
 ```clojure
 {:foo/my-first-action {:metadata {:id :foo/my-first-action}
                        :f (fn [req] "gogogogo")}}
