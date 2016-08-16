@@ -44,6 +44,7 @@ Successfully compiled "resources/public/js/compiled/app.js" in 39.277 seconds.
 The `(reset)` command starts all our services as well as figwheel for continuous compilation/refresh of our clojurescript.
 
 You can now browse to `localhost:8080` where you should see:
+
 [[images/ck_app_initial_page.png]]
 
 
