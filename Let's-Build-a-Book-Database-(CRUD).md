@@ -41,4 +41,10 @@ Successfully compiled "resources/public/js/compiled/app.js" in 39.277 seconds.
 2016-08-16 10:05:10,520 INFO  [b.s.socket] Starting Socket Service
 ```
 
-The `(reset)` command starts all our services as well as figwheel for continuous compilation of our clojurescript.
+The `(reset)` command starts all our services as well as figwheel for continuous compilation/refresh of our clojurescript.
+
+You can now browse to `localhost:8080` where you should see:
+
+
+### Step 2: Building the UI
+
