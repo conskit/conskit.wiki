@@ -2,7 +2,7 @@ In this tutorial, we'll be building a very simple CRUD based book catalog/reposi
 
 
 ### Step 1: Creating and Running the project
-Let's get started by creating a new project using the [ck_app]() lein template:
+Let's get started by creating a new project using the [ck_app](https://github.com/conskit/ck_app) lein template:
 
 ```
 lein new ck_app bookdb
@@ -39,5 +39,6 @@ Successfully compiled "resources/public/js/compiled/app.js" in 39.277 seconds.
 2016-08-16 10:05:10,518 INFO  [c.server] Starting Web server on port 8080
 2016-08-16 10:05:10,519 INFO  [b.core] Start Application
 2016-08-16 10:05:10,520 INFO  [b.s.socket] Starting Socket Service
-#object[puppetlabs.trapperkeeper.internal$eval14575$build_app_STAR___14580$fn$reify__14590 0x44c2b8f1 "puppetlabs.trapperkeeper.internal$eval14575$build_app_STAR___14580$fn$reify__14590@44c2b8f1"]
 ```
+
+The `(reset)` command starts all our services as well as figwheel for continuous compilation of our clojurescript.
