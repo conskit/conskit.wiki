@@ -50,4 +50,8 @@ You can now browse to `localhost:8080` where you should see:
 
 ### Step 2: Building the Menu
 
-Sticking with Conskit's [guidelines](https://github.com/conskit/conskit/wiki/Guidelines), we will be building this every aspect of this application using a UI driven approach. Lets start with our Menu.
+Sticking with Conskit's [guidelines](https://github.com/conskit/conskit/wiki/Guidelines), we will be building this every aspect of this application using a UI driven approach. We'll be using the following theme as base:
+
+https://blackrockdigital.github.io/startbootstrap-bare/
+
+Lets start with our Menu.
