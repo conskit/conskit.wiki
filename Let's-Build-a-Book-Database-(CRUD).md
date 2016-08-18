@@ -48,5 +48,6 @@ You can now browse to `localhost:8080` where you should see:
 [[images/ck_app_initial_page.png]]
 
 
-### Step 2: Building the UI
+### Step 2: Building the Menu
 
+Sticking with Conskit's [philosophy](), we begin building our UI first and let that drive the 
