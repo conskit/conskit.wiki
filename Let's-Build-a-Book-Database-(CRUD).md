@@ -50,9 +50,43 @@ You can now browse to `localhost:8080` where you should see:
 
 ### Step 2: Prepping The UI
 
-Sticking with Conskit's [guidelines](https://github.com/conskit/conskit/wiki/Guidelines), we will be building this every aspect of this application using a UI driven approach. We'll be using the following theme as base:
+At this point you should open the project in your favorite editor/IDE. Sticking with Conskit's [guidelines](https://github.com/conskit/conskit/wiki/Guidelines), we will be building every aspect of this application using a UI driven approach. We'll be using the following theme as base:
 
-https://blackrockdigital.github.io/startbootstrap-bare/
+https://startbootstrap.com/template-overviews/bare/
 
-1. Copy the files `bootstrap.min.js` and `jquery.js` to the `resources/public/js/` folder
-2. Create a folder named `fonts` and `css` then copy the all the fonts from the theme along with `bootstrap.min.css` to the relevant directory.
+1. Download the theme
+2. Copy the files `bootstrap.min.js` and `jquery.js` to the `resources/public/js/` folder in `bookdb`
+3. Create a folder named `fonts` and `css` under `resources/public` then copy the all the fonts from the theme along with `bootstrap.min.css` to the respective directory.
+
+To include these assets within our html we'll be editing our `core.clj` located at `src/clj/bookdb/`. There's a lot going on in this namespace but let's focus on the the very first function in the file: `template`
+
+```clojure
+(defn template
+  [rendered-html meta state]
+  (h/html5
+    [:head
+     [:meta {:charset "utf-8"}]
+     (h/include-css "/css/bootstrap.min.css") ;; <=== |include bootstrap css|
+     [:title (:title meta)]]
+    [:body
+     [:div#app rendered-html]
+     [:script#app-state {:type "application/edn"} state]
+     (h/include-js "/js/compiled/app.js")
+     (h/include-js "/js/bootstrap.min.js")  ;; <=== |include boostrap js|
+     [:script "bookdb.core.init()"]]))
+```
+
+So as seen above we've added our js and css to the hiccup based template. To get a better understanding of the structure of the template and the purpose of this function, see the documentation for [ck.react-server](https://github.com/conskit/ck.react-server). 
+
+In addition to the above we also need to provide a way for our assets to be served by the web server. If we shift our focus further down the same `bookdb.core` namespace you'll notice that we have controller defined called `main-ctrlr`. There are a couple actions defined within this controller but the most important one at the moment is the `scripts` action:
+
+```clojure
+...
+(action
+    ^{:route #"/js.*"}
+    scripts
+    [req]
+    (r/resource-response (:uri req) {:root "public"}))
+```
+
+
