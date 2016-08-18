@@ -89,4 +89,6 @@ In addition to the above we also need to provide a way for our assets to be serv
     (r/resource-response (:uri req) {:root "public"}))
 ```
 
+Pretty simple looking. As you can see, it has a single annotation that specifies its route.
+
 
