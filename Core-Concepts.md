@@ -277,4 +277,4 @@ So as you can see, the proof is in the pudding. Conskit only provides 1 service 
 
 Go check out some of the [modules](https://github.com/conskit/conskit/wiki/Modules) available to see how conskit is used. Also, check out the official [lein template](https://github.com/conskit/ck_app) and start building something today without any worries about the coupling of your components.
 
-Where Next? Take a look at some [Guidelines/Conventions]() that should make it easier to integrate your components and grow your application if you stick with them. 
+Where Next? Take a look at some [Guidelines](https://github.com/conskit/conskit/wiki/Guidelines) that should make it easier to integrate your components and grow your application if you stick with them. 
