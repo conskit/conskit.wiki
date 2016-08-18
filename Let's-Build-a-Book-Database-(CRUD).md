@@ -48,10 +48,11 @@ You can now browse to `localhost:8080` where you should see:
 [[images/ck_app_initial_page.png]]
 
 
-### Step 2: Building the Menu
+### Step 2: Prepping The UI
 
 Sticking with Conskit's [guidelines](https://github.com/conskit/conskit/wiki/Guidelines), we will be building this every aspect of this application using a UI driven approach. We'll be using the following theme as base:
 
 https://blackrockdigital.github.io/startbootstrap-bare/
 
-Lets start with our Menu.
+1. Copy the files `bootstrap.min.js` and `jquery.js` to the `resources/public/js/` folder
+2. Create a folder named `fonts` and `css` then copy the all the fonts from the theme along with `bootstrap.min.css` to the relevant directory.
