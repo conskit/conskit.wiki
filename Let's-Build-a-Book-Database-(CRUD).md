@@ -89,6 +89,20 @@ In addition to the above we also need to provide a way for our assets to be serv
     (r/resource-response (:uri req) {:root "public"}))
 ```
 
-Pretty simple looking. As you can see, it has a single annotation that specifies its route.
+It has a single annotation that specifies its route which captures any URL that starts with `"/js"` e.g. `/js/bootstrap.min.js`. In order to serve our CSS and fonts we need to provide similar actions for them as well. To the same controller add the following actions:
+
+```clojure
+(action
+    ^{:route #"/css.*"}
+    styles
+    [req]
+    (r/resource-response (:uri req) {:root "public"}))
+
+(action
+    ^{:route #"/fonts.*"}
+    fonts
+    [req]
+    (r/resource-response (:uri req) {:root "public"}))
+```
 
 
