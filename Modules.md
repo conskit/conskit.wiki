@@ -8,3 +8,5 @@
 
 
 ## Building your own Module
+
+Check out what the [ck_module](https://github.com/conskit/ck_module) template has to offer
