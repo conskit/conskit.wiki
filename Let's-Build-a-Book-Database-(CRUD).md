@@ -1,7 +1,15 @@
 In this tutorial, we'll be building a very simple CRUD based book catalog/repository. At the end of this tutorial you should hopefully have some appreciation of how to build applications with Conskit.
 
 - [Step 0: Info](#step-0-info)
-- [Step 1: Creating and Running the project](#step-1-creating-and-running-the-project) 
+- [Step 1: Creating and Running the project](#step-1-creating-and-running-the-project)
+- [Step 2: Prepping The UI](#step-2-prepping-the-ui)
+- [Step 3: Menu/Navigation](#step-3-menunavigation)
+- [Step 4: Listing the Books](#step-4-listing-the-books)
+- [Step 5: Creating new Books](#step-5-creating-new-books)
+- [Step 6: Updating Books](#step-6-updating-books)
+- [Step 7: Deleting Books](#step-7-deleting-books)
+- [Step 8: Enhance the application to a SPA/MPA Hybrid](#step-8-enhance-the-application-to-a-spampa-hybrid)
+- [Step 9: Package for production](#step-9-package-for-production) 
 
 
 ### Step 0: Info
