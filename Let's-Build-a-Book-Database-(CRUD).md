@@ -261,7 +261,7 @@ Save your file and voila! our page is back up and if you click "Create" it navig
 
 ### Step 4: Listing the Books 
 
-Now that we've setup our navigation, it's time to start looking at the book listing. We'll be using [Jquery DataTables]() to display the listing.
+Now that we've setup our navigation, it's time to start looking at the book listing. We'll be using [Jquery DataTables](https://datatables.net/) to display the listing.
 
 1. [Download](https://www.datatables.net/download/download) the latest version of the library
 2. Copy the appropriate CSS and JS files to their corresponding `resources/public` directory
