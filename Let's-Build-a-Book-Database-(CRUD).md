@@ -368,7 +368,7 @@ Let's return to the frontend and add this data to our table. In the `src/cljs/bo
                                             [:td ""]])]])}))
 ```
 
-Next, we need to pass the actual list of books to the table component. To do this we'll need to modify a [re-frame subscription]() in the `src/cljs/bookdb/subs.cljs file`. Change the subscription for `:name` to `:all-books` and modify the function as follows:
+Next, we need to pass the actual list of books to the table component. To do this we'll need to modify a [re-frame subscription](https://github.com/Day8/re-frame#subscribe) in the `src/cljs/bookdb/subs.cljs file`. Change the subscription for `:name` to `:all-books` and modify the function as follows:
 
 ```clojure
 (re-frame/register-sub
@@ -394,7 +394,7 @@ Bring up your browser after saving all the changes and you should see your table
 
 In the previous section we seeded our database with a couple of books to fill our table. The user, however, most likely will not have access to your database to execute queries or they may not even be privy to SQL at all. So, we need to provide a way for books to be added from the application and that's the purpose of our **_Create_** page. At the moment it only displays the message `Hello from another page`. Let's fix that.
 
-To build our form we'll make use of the [reagent-forms]() library. In the `views.cljs` file, add `[reagent-forms.core :refer [bind-fields]]` and add the following components at the top of the file:
+To build our form we'll make use of the [reagent-forms](https://github.com/reagent-project/reagent-forms) library. In the `views.cljs` file, add `[reagent-forms.core :refer [bind-fields]]` and add the following components at the top of the file:
 
 ```clojure
 (defn row [label input]
@@ -423,7 +423,7 @@ Next, modify the `page` component to look like:
   [book-form {} :create-book])
 ```
 
-This should display our form immediately after saving the changes. Notice we are dispatching a [re-frame event]() called `:create-book` with the form data: `@doc` as an argument. We need to create a handler for that event in `handlers.cljs`:
+This should display our form immediately after saving the changes. Notice we are dispatching a [re-frame event](https://github.com/Day8/re-frame#what-are-events) called `:create-book` with the form data: `@doc` as an argument. We need to create a handler for that event in `handlers.cljs`:
 
 ```clojure
 (re-frame/register-handler
@@ -439,7 +439,7 @@ This should display our form immediately after saving the changes. Notice we are
     db))
 ```
 
-In our handler we make use of [sente](), a websocket client, to send the command `:bookdb.actions/create-book` with the data from the form to the server and then redirect back to the home page, which means we need to create that action on the serverside. Create a new file `actions.clj` under `src/clj/bookdb` with the namespace `bookdb.actions`.
+In our handler we make use of [sente](https://github.com/ptaoussanis/sente), a websocket client, to send the command `:bookdb.actions/create-book` with the data from the form to the server and then redirect back to the home page, which means we need to create that action on the serverside. Create a new file `actions.clj` under `src/clj/bookdb` with the namespace `bookdb.actions`.
 
 ```clojure
 (ns bookdb.actions
