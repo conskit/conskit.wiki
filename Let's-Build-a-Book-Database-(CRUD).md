@@ -123,7 +123,7 @@ When you refresh the page at `localhost:8080` there should be a subtle change in
 
 Let's move on to the menu. We will have only 2 pages in our book application: the root page (`/`) will display all our books and provide functionality for manipulating them. The second page will provide a for for creating new book entries.
 
-Lets move over the navbar from our downloaded theme. The [lein template](https://github.com/conskit/ck_app) provides support out-the-box for [re-frame](). So we will be creating our views using [reagent]() style react components. 
+Lets move over the navbar from our downloaded theme. The [lein template](https://github.com/conskit/ck_app) provides support out-the-box for [re-frame](https://github.com/Day8/re-frame). So we will be creating our views using [reagent](https://reagent-project.github.io/) style react components. 
 
 I've found this online converter to be invaluable when transferring components from html themes to  reagent: http://htmltohiccup.herokuapp.com/. it's not perfect as `style` attributes convert to strings instead of maps but that's relatively easy to adjust afterwards or avoid by stricly using stylesheets.
 
@@ -804,7 +804,7 @@ Your output should looks similar to:
 
 Visit `localhost:8080` in your browser to view the application. It will take a litte time to start initially and you may even see an exception thrown by _hugsql_ but simply refreshing after the exception should bring up the application.
 
-If the application came up then you're probably wondering whats the difference and the truth is that there isn't much on the surface that's different (even the config files: `config.conf` and `prod.conf` aren't much different) but there's a hidden optimization that's provided by [ck.react-server]() through the use of Java's own [nashorn engine](http://openjdk.java.net/projects/nashorn/): the reagent/re-frame application is actually rendered on the server instead of on the client. Evidence of this can be see if you view the source of the page in production vs development.
+If the application came up then you're probably wondering whats the difference and the truth is that there isn't much on the surface that's different (even the config files: `config.conf` and `prod.conf` aren't much different) but there's a hidden optimization that's provided by [ck.react-server](https://github.com/conskit/ck.react-server) through the use of Java's own [nashorn engine](http://openjdk.java.net/projects/nashorn/): the reagent/re-frame application is actually rendered on the server instead of on the client. Evidence of this can be see if you view the source of the page in production vs development.
 
 ### Final Remarks
 
