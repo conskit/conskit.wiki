@@ -1,5 +1,9 @@
 In this tutorial, we'll be building a very simple CRUD based book catalog/repository. At the end of this tutorial you should hopefully have some appreciation of how to build applications with Conskit.
 
+- [Step 0: Info](#step-0-info)
+- [Step 1: Creating and Running the project](#step-1-creating-and-running-the-project) 
+
+
 ### Step 0: Info
 
 - Throughout this tutorial, where code snippets are shown, I've tried to indicate extacly where has changed through the use of this comment: `;; <== here`
