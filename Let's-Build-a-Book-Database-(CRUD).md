@@ -6,6 +6,7 @@ In this tutorial, we'll be building a very simple CRUD based book catalog/reposi
 - Whenever new components/functions are introduced, I don't specify in what order they should be defined. It is up to you to ensure that components/functions are defined such that they can be available to other components/functions that depend on them.
 - This tutorial requires JDK 1.8+
 - You can find the completed source code for this tutorial at https://github.com/conskit/bookdb
+- The tutorial assumes moderate familiarity with [reagent](https://reagent-project.github.io), [re-frame](https://github.com/Day8/re-frame), [sente](https://github.com/ptaoussanis/sente) and [hugsql](hugsql.org)
 
 
 ### Step 1: Creating and Running the project
