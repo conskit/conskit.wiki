@@ -5,6 +5,7 @@ In this tutorial, we'll be building a very simple CRUD based book catalog/reposi
 - Throughout this tutorial, where code snippets are shown, I've tried to indicate extacly where has changed through the use of this comment: `;; <== here`
 - Whenever new components/functions are introduced, I don't specify in what order they should be defined. It is up to you to ensure that components/functions are defined such that they can be available to other components/functions that depend on them.
 - This tutorial requires JDK 1.8+
+- You can find the completed source code for this tutorial at https://github.com/conskit/bookdb
 
 
 ### Step 1: Creating and Running the project
