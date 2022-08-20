@@ -80,7 +80,7 @@ In our `log-things` interceptor, `f` is the function for the action being wrappe
 ### Registration
 
 After all your actions, bindings, controllers and interceptors have been defined, how do they all tie together?
-This is where our Trapperkeeper service comes into play. You would effectively create your own Trapperkeeper servive that
+This is where our Trapperkeeper service comes into play. You would effectively create your own Trapperkeeper service that
 depends on the service provided by Conskit (:ActionRegistry) and then, using the methods provided by the service, you would register
 your controllers, bindings and interceptors:
 
